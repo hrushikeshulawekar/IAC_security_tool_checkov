@@ -66,4 +66,7 @@ checkov --help
 13. Scan directory
 checkov -d .
 
+14, create json report
+checkov -d . -o json > checkov-report.json
+
 Expected result: Checkov should be installed and accessible from the Jenkins user's terminal.
