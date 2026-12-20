@@ -11,7 +11,57 @@ sudo apt install terraform -y
 
 terraform version
 
+#chackov
+
+Install Checkov on Ubuntu using pipx
+1. Install pipx
+bash
+sudo apt update
 sudo apt install pipx -y
+
+2. Install Checkov
+bash
 pipx install checkov
+
+3. Configure PATH
+bash
 pipx ensurepath
+
+4. Add pipx directory to PATH permanently
+bash
+echo 'export PATH="/var/lib/jenkins/.local/bin:$PATH"' >> ~/.bashrc
+
+5. Apply PATH changes to the current session
+bash
+export PATH="/var/lib/jenkins/.local/bin:$PATH"
+
+6. Verify pipx installation
+bash
+pipx list
+
+7. Verify Checkov executable
+bash
+which checkov
+
+8. Check Checkov version
+bash
 checkov --version
+
+9. If Checkov is not recognized, run directly
+bash
+/var/lib/jenkins/.local/bin/checkov --version
+
+10. Check executable location
+bash
+ls -l /var/lib/jenkins/.local/bin/checkov
+
+11. Verify PATH
+bash
+echo $PATH
+
+12. Test Checkov
+bash
+checkov --help
+
+
+Expected result: Checkov should be installed and accessible from the Jenkins user's terminal.
