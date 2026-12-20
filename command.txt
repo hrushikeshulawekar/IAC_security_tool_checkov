@@ -63,5 +63,7 @@ echo $PATH
 bash
 checkov --help
 
+13. Scan directory
+checkov -d .
 
 Expected result: Checkov should be installed and accessible from the Jenkins user's terminal.
